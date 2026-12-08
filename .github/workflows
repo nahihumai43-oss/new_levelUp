@@ -1,4 +1,4 @@
-name: Scrape and Lavel
+name: Scrape and Save Playlists
 
 on:
   workflow_dispatch:
